@@ -18,7 +18,7 @@ const OUTPUT_PATH = "/output/entry.txt";
 // One tight sentence: names both foods, gives two concrete reasons the
 // pairing works (brine vs richness, crunch vs cream), and ends on the joke.
 const ENTRY =
-  "Peanut butter and pickles: the brine slices through the richness, the crunch rescues the cream — salty, sour, and stubbornly right together.";
+  "Peanut butter and pickles: the brine cuts the fat, the crunch rescues the cream — salty, sour, and stubbornly right together.";
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 199;
